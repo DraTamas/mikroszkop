@@ -3,27 +3,48 @@
 table {
     width: 100%;
     border-collapse: collapse;
-    margin: 20px auto;
+   
+    padding: 0px 10px 0px 10px;
     background-color: #ffffe6;
     font-family: 'Risque', cursive;
-}
-main{
-    display: table;
-    
+    grid-area: t;
 }
 body{
     background-color: #2eb8b8;
     background-image: url("kepek/hatter.jpg");
     margin: 50px;
+}
+header{    
+    font-family: 'Great Vibes', cursive;
+    background-color: #1f7a7a;
+    color: #ffffe6;
+    grid-area: h;
+}
+header h1{
+    margin: auto;
+    width: 100%;
+    text-align: center;
+    font-size: 400%;
+}
+main{
+    padding-bottom: 20px;
+    background-color: #ffffe6;	
+    font-family: 'Risque', cursive;
+    display: grid;
+    justify-content: center;
+    align-items: start;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-areas:"h h h"
+    "n t as";
 }                 
 caption {
     font-size: 200%;
     font-weight: bold;
     margin-bottom: 10px;
     text-transform: uppercase;
-    font-variant: small-caps;
-    color: #1f7a7a;
-    background-color: ;
+    font-variant: small-caps;    
+    color: white;    
+    text-shadow: -1px 0 #1f7a7a, 0 1px #1f7a7a, 1px 0 #1f7a7a, 0 -1px #1f7a7a;
 }
 table td {
     border: 2px dotted #1f7a7a;
@@ -31,8 +52,56 @@ table td {
     vertical-align: middle;
     text-align: center;
     font-size: 95%;
-    
 }
+caption{
+    padding: 5px;
+    margin: auto;
+}
+.hatter{
+    background-color: #1f7a7a;;
+    padding-bottom: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+nav{
+    display: block;    
+    padding: 15px;
+    margin: 5px; 
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    grid-area: n;
+    justify-self: center;
+}
+aside{
+    display: block;
+    text-align: justify;
+    font-size: 85%;
+    padding: 12px;
+    margin: 0px;
+    grid-area: as;
+}
+aside a{
+    text-decoration: none;
+    color: #1f7a7a;
+}
+aside a:hover{
+    background-color: #1f7a7a; 
+    color: #ffffe6;
+}    
+nav a{
+    font-size: 35px;
+    font-variant: small-caps;    
+    color: black;
+    text-decoration: none;  
+}
+td{
+    font-size: 50px;
+}
+nav a:hover{    
+    background-repeat: no-repeat;
+    background-color: #1f7a7a; 
+    color: #ffffe6;
+}    
 table tr:nth-child(even) {
     background-color: #f2f2e6; 
 }
@@ -41,7 +110,16 @@ table tr:hover {
     transition: 0.3s;
 }
 table td:first-child {
+    font-size: 25px;
     font-weight: bold;
     width: 25%;
     color: #1f7a7a;
+}
+@media screen and (max-width: 800px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "n"
+            "t";
+    }
 }

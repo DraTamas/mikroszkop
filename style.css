@@ -9,12 +9,22 @@ body{
     margin: 50px;
 }                        
 article {
- grid-area:   
+    text-align: justify;
+    grid-area: a;   
 }
 aside{
+    display: block;
+    text-align: justify;
+    font-size: 85%;
+    padding: 12px;
+    margin: 0px;
     grid-area: as;
 }    
 nav{
+    display: block;    
+    padding: 5px;
+    margin: 5px; 
+    overflow: hidden;
     grid-area: n;
 }
 main{    
@@ -26,10 +36,7 @@ main{
                         "n a as"
                         "f f f";
 }
-footer{
-    grid-area: f;
-}
-header {    
+header{    
     font-family: 'Great Vibes', cursive;
     background-color: #1f7a7a;
     color: #ffffe6;
@@ -43,12 +50,6 @@ header h1{
     text-align: center;
     font-size: 400%;
 }
-nav{
-    display: block;    
-    padding: 5px;
-    margin: 5px; 
-    overflow: hidden;	
-}
 nav a{
     text-decoration: none;
     display: block;
@@ -59,14 +60,6 @@ nav a:hover{
     background-repeat: no-repeat;
     background-color: #1f7a7a; 
     color: #ffffe6;
-    background-image: url("../design/menu.png");
-}
-aside{    
-    display: block;
-    text-align: justify;
-    font-size: 85%;
-    padding: 12px;
-    margin: 0px;
 }
 aside a{
     text-decoration: none;
@@ -81,7 +74,7 @@ section{
     border-right: 2px #1f7a7a dotted;    
     padding: 0px 10px 0px 10px;
 }
-section h1{
+section h2{
     margin-top: 0px;
     padding-top: 10px;
     text-transform: uppercase;
@@ -89,17 +82,11 @@ section h1{
     color: white;    
     text-shadow: -1px 0 #1f7a7a, 0 1px #1f7a7a, 1px 0 #1f7a7a, 0 -1px #1f7a7a;
 }
-section h2{
+section h3{
     text-transform: uppercase;
     font-variant: small-caps;
     font-size: 90%;
     
-}
-#kepekmutat{
-    cursor: pointer;
-}
-#keptarolo{
-    display: none;
 }
 section a{
     text-decoration: none;
@@ -108,11 +95,8 @@ section a{
 section a:hover{
     background-color: #1f7a7a; 
     color: #ffffe6;
-}
-article{
-    text-align: justify;
-}    
-article h2{
+} 
+article h3{
     font-weight: bold;
     text-transform: uppercase;
     font-variant: small-caps;
@@ -121,14 +105,10 @@ article h2{
 ul{
     list-style-type: none;
 }
-.munkaklista{
-    text-align: center;
-    list-style-type: none;
-    margin: 4px;
-}
 footer{
     background-color: #1f7a7a;
     color: #ffffe6;
+    grid-area: f;
 }
 footer p{
     margin: 0px 0px 5px 0px;
@@ -137,69 +117,20 @@ footer a{
     text-decoration: none;
     color: #ffffe6;
 }
-#footerbal{    
-    padding: 5px; 
-    margin: 5px;
-    text-align: center;
-}
-#footerjobb{    
-    padding: 5px; 
-    margin: 5px;
-    text-align: center;
-}
-#footerlenn{
-    text-align: center;
-    margin: 5px;
-    padding-bottom: 10px;
-    font-size: 85%;
-}
-.tartalomvege{
-    margin-bottom: 0px;
-    padding-bottom: 10px;
-}
 .mikrokep{
     display: block;
     padding: 10px 10px 10px 10px;
     background-color: #1f7a7a;
     float: left;
     width: 326px;
-    text-align: center;
-    margin: 30px;
-}
-.mikrokep img {
-    border: 2px #ffffe6 solid;    
+    margin: 40px;
 }
 figcaption {
     font-style: italic;
     color: #ffffe6;
     margin: 6px 0 0 0;
     text-align: left;
-}
-.mikrofilm{
-    display: block;
-    padding: 10px 10px 10px 10px;
-    background-color: #1f7a7a;
-    margin: auto;
-    width: 326px; 
-}
-.mikrofilm video{
-    border: 2px #ffffe6 solid;
-    max-width: 300px;
-    max-height: fit-content;
-}
-.kepjobb{
-    float:right;        
-    margin: 5px 0px 5px 10px;
-}
-.kepjobb img{
-    border: 2px solid #1f7a7a;
-    max-width: 200px;
-}
-#lol{
-    text-align: center;
-}
-.progi{
-    text-align: center;
+    margin: 30px;
 }
 .nobackgras:hover{
     background-color: #ffffe6; 
@@ -209,28 +140,8 @@ figcaption {
     background-color: #ffffe6; 
     color: #ffffe6;
 }
-#vilagos{
-    background-color: azure;
-    color: red;
-}
-#sotet{
-    background-color: black;
-    color: white;
-}
-#starwars{
-    background-color: black;
-    color: yellow;
-}
-#minecraft{
-    background-color: #4db8ff;
-    color: #008000;
-}
-#eredeti{
-    background-color: #ffffe6;
-    color: #1f7a7a;
-}
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 400px) {
     main{
         display: grid;
         grid-template-columns:1fr;
@@ -238,7 +149,7 @@ figcaption {
             "h"
             "n"
             "as"
-            "s"
+            "a"
             "f";
     }
     nav{        
@@ -257,8 +168,7 @@ figcaption {
         background-color: #1f7a7a;
         color: #ffffe6;
         border: 5px solid #ffffe6;
-        float: right;
-        width: 25%;
+        box-sizing: border-box;
     }
     aside a{    
         color: #ffffe6;
@@ -273,17 +183,13 @@ figcaption {
     }
     section{
         border: none;
-        margin: 0px;
+        margin: 10px;
         padding: 10px;
-        float: left;
-        width: 70%;
+        
+        min-width: 200px;
     }      
     .mikrokep{    
         margin: auto;
         width: 320px;        
-    }
-    .mikrofilm{    
-        margin: auto;
-        width: 320px;       
     }
 }
